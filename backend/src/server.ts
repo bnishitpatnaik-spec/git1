@@ -19,6 +19,8 @@ app.use(cors({
     'http://localhost:8083',
     'http://127.0.0.1:8080',
     'http://localhost:3000',
+    'http://192.168.1.36:8081',
+    'http://192.168.1.36:8080',
   ],
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
